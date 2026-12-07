@@ -13,7 +13,7 @@ def add(a, b):
 @app.route("/")
 def hello():
     visites = cache.incr("hits")
-    return f"Hello DevOps ENSAM ! Visite numero {visites}\n"
+    return f"Bonjour depuis la branche dev ! Visite numero {visites}\n"
 
 
 if __name__ == "__main__":
